@@ -104,6 +104,7 @@ extract() {
 # GIT
 # -----------------------------------------------------------------------------
 alias g='git'
+alias ga='git add .'
 
 # Status & diff
 alias gs='git status'
@@ -136,6 +137,7 @@ alias gcb='git checkout -b'
 alias gf='git fetch'
 alias gfa='git fetch --all --prune'
 alias gp='git push'
+alias gpm='git push -u origin main'
 alias gpu='git push --set-upstream origin HEAD'
 alias gpf='git push --force-with-lease'
 alias gl='git pull'
